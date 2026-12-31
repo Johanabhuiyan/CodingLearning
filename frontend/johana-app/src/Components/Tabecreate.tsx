@@ -6,6 +6,8 @@
     { id: 1, name: 'Johana', role: 'Developer', status: 'Active' },
     { id: 2, name: 'Sameh', role: 'Designer', status: 'Offline' },
     { id: 3, name: 'Daddy', role: 'Manager', status: 'Active' },
+    { id: 3, name: 'Mommy', role: 'Supporter', status: 'Angry' },
+
   ]
 
   export default class Tabecreate extends Component {
