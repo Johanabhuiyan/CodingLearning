@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import Tabecreate from './Components/Tabecreate'
 import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
@@ -7,6 +8,7 @@ import './johanasamehmojar.css'
 
 function AppJohana() {
   const [count, setCount] = useState(0)
+
 
   return (
     <>
@@ -18,10 +20,11 @@ function AppJohana() {
         </div>
         <div>
           <h1>Johana's Frontend started</h1>
-          <p>
-            Edit <code>src/App.tsx</code> and save to test <code>HMR</code>
-          </p>
+          <p>Welcome!</p>
+          <p>Happy New Year 2027!</p>
         </div>
+        <div><Tabecreate /></div>
+        
         <button
           type="button"
           className="counter"
