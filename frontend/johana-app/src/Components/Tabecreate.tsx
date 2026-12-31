@@ -2,11 +2,12 @@
   import { Component } from 'react'
   import '../johanasamehmojar.css'
 
+  //Todo: do a API call to get this users data from DB using python 
   const users = [
     { id: 1, name: 'Johana', role: 'Developer', status: 'Active' },
     { id: 2, name: 'Sameh', role: 'Designer', status: 'Offline' },
     { id: 3, name: 'Daddy', role: 'Manager', status: 'Active' },
-    { id: 3, name: 'Mommy', role: 'Supporter', status: 'Angry' },
+    { id: 4, name: 'Mommy', role: 'Supporter', status: 'Angry' },
 
   ]
 
@@ -21,14 +22,14 @@
             style={{ borderCollapse: 'collapse', width: '100%' }}
           >
             <thead>
-              <tr style={{ backgroundColor: '#f2f2f2', textAlign: 'left' }}>
+              <tr style={{ backgroundColor: '#f2eaea', textAlign: 'left' }}>
                 <th>ID</th>
                 <th>Name</th>
                 <th>Role</th>
                 <th>Status</th>
               </tr>
             </thead>
-            <tbody>
+            <tbody style={{ backgroundColor: '#f7f4f4', textAlign: 'left' }}>
               {users.map((user) => (
                 <tr key={user.id}>
                   <td>{user.id}</td>
