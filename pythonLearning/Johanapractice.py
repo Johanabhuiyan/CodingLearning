@@ -28,3 +28,12 @@ print (f"Sum of mynumbers: {resultthree}")  # Output: Sum of mynumbers: 23
 print (f"Sum of tennumbers: {resultfour}")  # Output: Sum
 
 def multipli
+
+
+ const users = [
+    { id: 1, name: 'Johana', role: 'Developer', status: 'Active' },
+    { id: 2, name: 'Sameh', role: 'Designer', status: 'Offline' },
+    { id: 3, name: 'Daddy', role: 'Manager', status: 'Active' },
+    { id: 4, name: 'Mommy', role: 'Supporter', status: 'Angry' },
+
+  ]
